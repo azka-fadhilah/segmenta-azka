@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Segmenta</string>
+    <string name="brand_title">SEGMENTA</string>
+    <string name="brand_subtitle">Smart Audience Segmentation &amp; Campaign Planner</string>
+    <string name="onboarding_headline">Kenali audiensmu,\nbagi jadi segmen yang tepat.</string>
+    <string name="onboarding_subheadline">Gabungkan data demografis, geografis, psikografis, dan perilaku untuk menemukan siapa yang paling relevan dengan kampanyemu.</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_builder">Bangun Segmen</string>
+    <string name="nav_insight">Insight</string>
+    <string name="nav_campaign">Kampanye</string>
+    <string name="nav_profile">Profil</string>
+    <string name="data_simulation_badge">Data Simulasi</string>
+</resources>

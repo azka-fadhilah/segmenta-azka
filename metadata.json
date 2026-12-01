@@ -1,0 +1,6 @@
+{
+  "name": "Segmenta",
+  "description": "Smart Audience Segmentation & Campaign Planner untuk mahasiswa, digital marketer, dan praktisi PR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
